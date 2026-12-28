@@ -1,0 +1,6 @@
+{
+  "name": "Tiebreakr",
+  "description": "An AI-assisted decision workspace that breaks down choices into interactive pros and cons lists, weighted comparison tables, and SWOT analyses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
